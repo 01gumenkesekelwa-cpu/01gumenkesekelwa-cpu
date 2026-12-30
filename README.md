@@ -1,44 +1,69 @@
 
-# Hi, I'm Sekelwa Gumenke 👋
+# Hi, I'm Sekelwa Gumenke 👋🏾
 
-🎓 Postgraduate Diploma in Data Science Candidate at Wits University
+### Data Science \| AI & LLM Engineering \| Applied Machine Learning
 
-💼 Data Science Intern at Wingu Academy
+ Postgraduate Diploma in Data Science – Distinction, University of the Witwatersrand
+ 
+💼 Data Science Intern | Education Technology
 
-📊 Data Analytics | 🤖 Machine Learning | 🏗️ Data Engineering
+🤖 Interested in building intelligent applications using Machine Learning, Generative AI and Large Language Models.
 
+I am a Data Science professional with an academic background in Mathematics, Information Technology and Education. My interests lie at the intersection of data science, artificial intelligence and software-driven problem solving.
 
-I am passionate about using data to solve real-world problems through analytics, machine learning, and data-driven decision-making.
-
-Currently combining postgraduate studies in Data Science with industry experience at Wingu Academy, exploring how data science and AI can solve real-world challenges in the education technology sector.
+I enjoy exploring how data, machine learning and AI can be combined to develop practical, intelligent solutions to real-world challenges.
 
 ---
 
-## 🏆 Recent Achievement
+🎓 Academic Achievement
 
-Achieved an **86% average** in Semester 1 of the Wits Postgraduate Diploma in Data Science, including:
+Postgraduate Diploma in Data Science – University of the Witwatersrand
 
-- Mathematical & Statistical Foundations of Data Science
-- Programming for Data Scientists
-- Applied Machine Learning
-- Data Science in Practice
+Completed with Distinction | 2026
+
+Selected academic results:
+
+|Module                                 |Final Mark|
+|---------------------------------------|---------:|
+|Applied Machine Learning               |90%       |
+|Data Science in Practice               |90%       |
+|Data Science in Education              |90%       |
+|Social Media Analysis                  |86%       |
+|Programming for Data Scientists        |84%       |
+|Health Analytics for Data Science      |85%       |
+|Spatio-temporal Data Analytics         |85%       |
+|Mathematical & Statistical Foundations |80%       |
+|Visualising African Societies with Data|60%       |
 
 ---
 ## 💼 Industry Experience
 
-**Data Science Intern | Wingu Academy**
+Data Science Intern | Education Technology
 
 November 2026 – April 2027
 
-- Gaining practical industry experience in Data Science within the Education Technology (EdTech) sector.
-- Exploring the application of machine learning and predictive analytics to educational challenges.
-- Applying data science concepts to real-world problems.
-- Developing practical experience in data-driven decision-making and AI solutions.
-- Bridging educational domain knowledge with data science and technology.
+Gaining practical industry exposure to the application of Artificial Intelligence and Data Science in educational technology.
 
-Focus Areas: Machine Learning | Predictive Analytics | Education Technology | Artificial Intelligence | Data Science 
+Project focus: AI-powered Moodle Learning Assistance
 
----
+Exploring the design and development of an AI-powered learning assistant that integrates Large Language Models with educational content to provide context-aware, guided learning support.
+
+Key areas of project exposure:
+
+• Retrieval-Augmented Generation (RAG): Exploring retrieval-based architectures that connect LLMs with relevant educational content.
+
+• AI Learning Assistants: Investigating AI-powered assistance for learners within a Moodle learning environment.
+
+• Socratic Tutoring: Exploring guided learning approaches that encourage learners to reason through problems rather than simply receive answers.
+
+• Content Compatibility: Assessing educational content and its suitability for retrieval and integration into AI applications.
+
+• Responsible AI: Considering age-appropriate responses, safeguards, learner engagement and teacher oversight.
+
+• Technical Feasibility: Exploring the architecture, tools and requirements for developing an AI-assisted learning solution.
+
+Technical focus: RAG | LLM Applications | Generative AI | AI Engineering | Moodle | Educational Technology
+___
 
 ## 👩🏽‍💻 About Me
 
@@ -103,22 +128,30 @@ Python implementation of a Bronze → Silver → Gold data pipeline demonstratin
 
 ---
 
-## 🌱 Currently Learning
+## 🌱 Current Technical Development
 
-- SQL for Data Analytics
-- Power BI
-- Applied Machine Learning
-- Data Engineering Concepts
-- Data Visualization
+Currently deepening my understanding of:
 
----
+• LLM application development
+• RAG architecture and retrieval pipelines
+• Vector databases and semantic search
+• LLM orchestration
+• Applied Machine Learning
+• AI system design and evaluation
+• Data Engineering and scalable data pipelines
 
-## 🎯 Career Goals
+────────
 
-- Transition into a Data Analyst or Data Scientist role
-- Build industry-ready analytics and machine learning skills
-- Develop practical data engineering expertise
-- Create data-driven solutions for real-world challenges
+🎯 Professional Interests
+
+• AI/LLM Engineering
+• Machine Learning Engineering
+• Applied Artificial Intelligence
+• Data Science
+• Data Engineering
+• Generative AI and Intelligent Systems
+
+I am particularly interested in building reliable, context-aware AI applications that combine machine learning, retrieval systems and large language models to solve meaningful problems
 
 ---
 
